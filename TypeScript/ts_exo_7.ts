@@ -17,7 +17,7 @@ let counter: number= 0;
 let Temperatura: number[] = [Lunedi, Martedi, Mercoledi, Giovedi, Venerdi, Sabato, Domenica]
 for(let i: number = 0; i< Temperatura.length; i++){
     if(Temperatura[i] >=32){
-        counter= counter+1   
+        counter= counter+1  
     }
 }
 console.log("Giorni caldi=", counter)
