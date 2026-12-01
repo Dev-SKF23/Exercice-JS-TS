@@ -34,6 +34,7 @@ console.log(sommaPositivi([-3, -5]));
 
 
 //ES3 trovaMinimo
+console.log("trovaMinimo")
 function trovaMinimo(a: number[]): number{
     let min: number= a[0]
     for(let i= 0; i<a.length; i++){
@@ -49,7 +50,8 @@ console.log(trovaMinimo([5, 5, 5]))
 
 
 //ES4 contamaggiore
-function contamaggioredi(arr: number[], threshold: number): number{
+console.log("contamaggiore")
+function contamaggiore(arr: number[], threshold: number): number{
     let somma: number= 0
     for(let i = 0; i<arr.length; i++){
         if(arr[i]>threshold){
@@ -59,11 +61,12 @@ function contamaggioredi(arr: number[], threshold: number): number{
     return somma
 }
 
-console.log(contamaggioredi([4, 8, 2, 10], 5))
-console.log(contamaggioredi([1, 2, 3], 3))
+console.log(contamaggiore([4, 8, 2, 10], 5))
+console.log(contamaggiore([1, 2, 3], 3))
 
 
 //ES5 replace
+console.log("replace")
 function replace(arr: number[], target: number, replacement:number): number[]{
     for(let i= 0; i<arr.length; i++){
         if(arr[i]=== target){
@@ -76,6 +79,7 @@ console.log(replace([5, 3, 5, 8], 5, 1))
 
 
 //ES6 tuttiPositivi 
+console.log("tuttiPositivi")
 function tuttiPositivi(a: number[]): boolean{
     for(let i: number= 0; i<a.length; i++){
         if(a[i]<=0){
@@ -87,6 +91,7 @@ function tuttiPositivi(a: number[]): boolean{
 
 
 //ES7 Scope
+console.log("Scope")
 let punti: number= 5; 
 
 if(punti > 0){
@@ -133,3 +138,44 @@ let studente: Studente[]= [{
 ];
 
 console.log(contaIscritti(studente))
+
+//ES10 primoDellaClasse
+/*type Studente= {
+    nome: string; 
+    matricola: number; 
+    voti: number[]; 
+}
+
+function media(voti: number[]):number{
+    if(voti.length === 0){
+        return 0
+    }
+    let somma: number= 0
+    for(let i: number= 0; i<voti.length; i++){
+        somma= somma + voti[i]
+    }
+    return somma/voti.length
+}
+
+function primoDellaClasse(studenti: Studente[]): Studente{
+    let migliore: Studente= studenti[0]
+    let mediaMigliore: number = media(migliore.voti)
+
+    for(let i: number= 1; i<studenti.length;i++){
+       let mediaCorrente: number = media(studenti[i].voti)
+       if (mediaCorrente>mediaMigliore){
+        migliore= studenti[i]
+        mediaMigliore= mediaCorrente
+       }
+    }
+    return migliore
+}
+
+let studente: Studente[]= [
+    {nome: "Mario", matricola: 537847, voti: [20, 28]},
+    {nome: "Paola", matricola: 537857, voti: [18, 18]}, 
+    {nome: "Andrea", matricola: 537483, voti: [20, 18]},
+    {nome: "Luca", matricola: 537948, voti:[]}
+]
+console.log(primoDellaClasse(studente))*/
+
