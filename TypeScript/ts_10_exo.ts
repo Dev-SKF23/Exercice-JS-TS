@@ -1,4 +1,4 @@
-console.clear()
+/*console.clear()
 
 // ES1 contaPari
 console.log("contaPari")

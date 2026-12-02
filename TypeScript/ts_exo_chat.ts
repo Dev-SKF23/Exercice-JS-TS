@@ -55,6 +55,4 @@ console.log(sommaVoti(s2))
 console.log("Media")
 console.log(media(s1))
 console.log(media(s2))
-console.log(contaPromossi(studenti)); // 2
-
-//Inventariio*/
+console.log(contaPromossi(studenti)); */
