@@ -89,3 +89,23 @@ if(n===0){
 } // quand n atteint 0, la fonction retourne 1 et arrête la recursion
 //2 L'appel recursif
 return n * factorielle(n - 1) // La fonction s'appel elle même avec un nombre inf de 1
+
+
+//Autre cocept de comprehension de la recursivité
+//Exemple de nombre triangulaire
+function triangle(n: number): number{
+    if(n==1)
+        return 1;;
+    else
+        return n+ triangle(n-1).
+}
+/*Un nombre triangulaire represente le nombre de point necessaire pour former un triangle 
+EXEMPLE 
+T1= 1
+T2= 1+2=3
+T3= 1+2+3=6
+T4=1+2+3+4=10 
+Alors la grande idée du professeur: pour calculer un nombre triangulaire, 
+on ajoute n au nombre triangulaire precedent (exemple T4= 4+T3)  */
+//C'est precisement 
+return n + triangle(n-1);
